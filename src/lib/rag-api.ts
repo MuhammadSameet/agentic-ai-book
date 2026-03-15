@@ -14,6 +14,7 @@ const BACKEND_URL = (typeof process !== 'undefined' && process.env?.BACKEND_URL)
 export async function queryRAG(query: string, topK: number = 5) {
   try {
     console.log('[RAG] Processing query:', query);
+    console.log('[RAG] Backend URL:', BACKEND_URL);
 
     // Call backend RAG API directly
     const response = await fetch(`${BACKEND_URL}/query`, {
@@ -27,22 +28,39 @@ export async function queryRAG(query: string, topK: number = 5) {
       })
     });
 
+    console.log('[RAG] Response status:', response.status);
+
     if (!response.ok) {
-      throw new Error(`Backend error: ${response.status} ${response.statusText}`);
+      const errorText = await response.text();
+      console.error('[RAG] Backend error:', response.status, errorText);
+      throw new Error(`Backend error: ${response.status} - ${errorText || response.statusText}`);
     }
 
     const data = await response.json();
     console.log('[RAG] Backend response:', data);
 
     return {
-      answer: data.answer,
+      answer: data.answer || 'No response from backend',
       sources: data.sources || [],
       confidence: data.confidence || 0
     };
   } catch (error) {
     console.error('[RAG] Error:', error);
+    const errorMessage = error instanceof Error ? error.message : 'Unknown error';
+    
+    // Provide helpful error message
+    let helpfulMessage = `Error: ${errorMessage}. `;
+    
+    if (errorMessage.includes('500')) {
+      helpfulMessage += 'Backend server error. Please check if the backend is running and API keys are configured correctly on Railway.';
+    } else if (errorMessage.includes('404')) {
+      helpfulMessage += 'Endpoint not found. Please verify the backend URL.';
+    } else if (errorMessage.includes('Failed to fetch')) {
+      helpfulMessage += 'Cannot connect to backend. Please ensure the backend is running.';
+    }
+    
     return {
-      answer: `I encountered an error: ${error instanceof Error ? error.message : 'Unknown error'}. Please make sure the backend is running at ${BACKEND_URL}.`,
+      answer: helpfulMessage,
       sources: [],
       confidence: 0
     };
