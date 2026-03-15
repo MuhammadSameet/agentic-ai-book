@@ -1,0 +1,27 @@
+{
+  "id": "chapter-8/neural-networks-in-robotics",
+  "title": "Neural Networks in Robotics",
+  "description": "Introduction",
+  "source": "@site/docs/chapter-8/neural-networks-in-robotics.md",
+  "sourceDirName": "chapter-8",
+  "slug": "/chapter-8/neural-networks-in-robotics",
+  "permalink": "/docs/chapter-8/neural-networks-in-robotics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-8/neural-networks-in-robotics.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Deep Learning Applications in Robotics",
+    "permalink": "/docs/chapter-8/deep-learning-applications"
+  },
+  "next": {
+    "title": "Human-Robot Interaction",
+    "permalink": "/docs/chapter-9/human-robot-interaction"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "chapter-5/sensor-fusion-and-integration",
+  "title": "Sensor Fusion and Integration",
+  "description": "Introduction",
+  "source": "@site/docs/chapter-5/sensor-fusion-and-integration.md",
+  "sourceDirName": "chapter-5",
+  "slug": "/chapter-5/sensor-fusion-and-integration",
+  "permalink": "/docs/chapter-5/sensor-fusion-and-integration",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-5/sensor-fusion-and-integration.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Sensor Types",
+    "permalink": "/docs/chapter-5/sensor-types"
+  },
+  "next": {
+    "title": "Computer Vision for Robotics",
+    "permalink": "/docs/chapter-5/computer-vision-for-robotics"
+  }
+}

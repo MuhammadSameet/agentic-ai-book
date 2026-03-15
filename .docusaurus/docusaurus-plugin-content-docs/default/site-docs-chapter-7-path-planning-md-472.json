@@ -1,0 +1,17 @@
+{
+  "id": "chapter-7/path-planning",
+  "title": "Chapter 7: Navigation & Mobility - Path Planning",
+  "description": "Overview",
+  "source": "@site/docs/chapter-7/path-planning.md",
+  "sourceDirName": "chapter-7",
+  "slug": "/chapter-7/path-planning",
+  "permalink": "/docs/chapter-7/path-planning",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-7/path-planning.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Path Planning"
+  }
+}

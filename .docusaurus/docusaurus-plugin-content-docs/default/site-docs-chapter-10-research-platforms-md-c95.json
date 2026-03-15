@@ -1,0 +1,26 @@
+{
+  "id": "chapter-10/research-platforms",
+  "title": "Research Platforms",
+  "description": "Research platforms in robotics serve as foundational systems for experimentation, development, and validation of new robotic technologies. These platforms provide standardized hardware and software frameworks that enable researchers to focus on innovation rather than basic infrastructure development.",
+  "source": "@site/docs/chapter-10/research-platforms.md",
+  "sourceDirName": "chapter-10",
+  "slug": "/chapter-10/research-platforms",
+  "permalink": "/docs/chapter-10/research-platforms",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-10/research-platforms.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Research Platforms"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Service Robots",
+    "permalink": "/docs/chapter-10/service-robots"
+  },
+  "next": {
+    "title": "Emerging Applications",
+    "permalink": "/docs/chapter-10/emerging-applications"
+  }
+}

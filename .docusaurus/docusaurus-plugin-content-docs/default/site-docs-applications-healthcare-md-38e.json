@@ -1,0 +1,17 @@
+{
+  "id": "applications/healthcare",
+  "title": "Healthcare Applications",
+  "description": "This section covers applications of Physical AI and Humanoid Robotics in healthcare settings.",
+  "source": "@site/docs/applications/healthcare.md",
+  "sourceDirName": "applications",
+  "slug": "/applications/healthcare",
+  "permalink": "/docs/applications/healthcare",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/applications/healthcare.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Healthcare Applications"
+  }
+}

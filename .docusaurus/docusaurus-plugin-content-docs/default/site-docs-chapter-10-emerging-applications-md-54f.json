@@ -1,0 +1,26 @@
+{
+  "id": "chapter-10/emerging-applications",
+  "title": "Emerging Applications",
+  "description": "The field of robotics continues to evolve rapidly, with new applications emerging across various domains. This chapter explores cutting-edge applications of robotics that are either in development or beginning to see commercial deployment, highlighting the technological challenges and opportunities in each area.",
+  "source": "@site/docs/chapter-10/emerging-applications.md",
+  "sourceDirName": "chapter-10",
+  "slug": "/chapter-10/emerging-applications",
+  "permalink": "/docs/chapter-10/emerging-applications",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-10/emerging-applications.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Emerging Applications"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Research Platforms",
+    "permalink": "/docs/chapter-10/research-platforms"
+  },
+  "next": {
+    "title": "Project Examples",
+    "permalink": "/docs/chapter-10/project-examples"
+  }
+}

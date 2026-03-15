@@ -1,0 +1,66 @@
+{
+  "permalink": "/blog/human-robot-interaction-techniques",
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/blog/2026-01-05-human-robot-interaction-techniques.md",
+  "source": "@site/blog/2026-01-05-human-robot-interaction-techniques.md",
+  "title": "Human-Robot Interaction Techniques - Designing Intuitive Robot Interfaces",
+  "description": "Human-Robot Interaction (HRI) is a critical aspect of modern robotics that focuses on designing interfaces and interaction patterns that make robots intuitive, safe, and effective to work with. As robots become more prevalent in our daily lives, from industrial settings to homes, the quality of human-robot interaction directly impacts the success and adoption of robotic systems.",
+  "date": "2026-01-05T00:00:00.000Z",
+  "tags": [
+    {
+      "inline": true,
+      "label": "human-robot-interaction",
+      "permalink": "/blog/tags/human-robot-interaction"
+    },
+    {
+      "inline": true,
+      "label": "ui",
+      "permalink": "/blog/tags/ui"
+    },
+    {
+      "inline": true,
+      "label": "ux",
+      "permalink": "/blog/tags/ux"
+    },
+    {
+      "inline": true,
+      "label": "interface-design",
+      "permalink": "/blog/tags/interface-design"
+    },
+    {
+      "inline": true,
+      "label": "collaboration",
+      "permalink": "/blog/tags/collaboration"
+    }
+  ],
+  "readingTime": 11.68,
+  "hasTruncateMarker": false,
+  "authors": [
+    {
+      "name": "Interaction Team",
+      "title": "Specialists in Human-Robot Interaction",
+      "url": "https://github.com/panaversity/robotics-textbook",
+      "imageURL": "https://github.com/panaversity.png",
+      "key": "interaction-team",
+      "page": null
+    }
+  ],
+  "frontMatter": {
+    "slug": "human-robot-interaction-techniques",
+    "title": "Human-Robot Interaction Techniques - Designing Intuitive Robot Interfaces",
+    "authors": [
+      "interaction-team"
+    ],
+    "tags": [
+      "human-robot-interaction",
+      "ui",
+      "ux",
+      "interface-design",
+      "collaboration"
+    ]
+  },
+  "unlisted": false,
+  "nextItem": {
+    "title": "Robotics Simulation Best Practices - From Development to Deployment",
+    "permalink": "/blog/robotics-simulation-best-practices"
+  }
+}

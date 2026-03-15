@@ -1,0 +1,17 @@
+{
+  "id": "applications/industrial",
+  "title": "Industrial Applications",
+  "description": "This section covers applications of Physical AI and Humanoid Robotics in industrial settings.",
+  "source": "@site/docs/applications/industrial.md",
+  "sourceDirName": "applications",
+  "slug": "/applications/industrial",
+  "permalink": "/docs/applications/industrial",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/applications/industrial.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Industrial Applications"
+  }
+}

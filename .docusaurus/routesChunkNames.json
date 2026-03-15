@@ -1,0 +1,675 @@
+{
+  "/blog-268": {
+    "__comp": "a6aa9e1f",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "110a1923"
+      },
+      {
+        "content": "b2647f61"
+      },
+      {
+        "content": "418b9de5"
+      },
+      {
+        "content": "a5ea0f9f"
+      },
+      {
+        "content": "bc4881af"
+      }
+    ],
+    "__props": "c15d9823"
+  },
+  "/blog/ai-agents-in-robotics-e23": {
+    "__comp": "ccc49370",
+    "__context": {
+      "data": {
+        "blogMetadata": "acecf23e"
+      },
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "content": "2808da9e"
+  },
+  "/blog/archive-182": {
+    "__comp": "9e4087bc",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "__props": "f81c1134"
+  },
+  "/blog/authors-0b7": {
+    "__comp": "621db11d",
+    "__context": {
+      "data": {
+        "blogMetadata": "acecf23e"
+      },
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "__props": "ef8b811a"
+  },
+  "/blog/fundamentals-of-robotics-education-d44": {
+    "__comp": "ccc49370",
+    "__context": {
+      "data": {
+        "blogMetadata": "acecf23e"
+      },
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "content": "ff3bbe52"
+  },
+  "/blog/human-robot-interaction-techniques-f49": {
+    "__comp": "ccc49370",
+    "__context": {
+      "data": {
+        "blogMetadata": "acecf23e"
+      },
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "content": "ec6eed16"
+  },
+  "/blog/introducing-robotics-platform-cb2": {
+    "__comp": "ccc49370",
+    "__context": {
+      "data": {
+        "blogMetadata": "acecf23e"
+      },
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "content": "9417ff5b"
+  },
+  "/blog/robotics-simulation-best-practices-b49": {
+    "__comp": "ccc49370",
+    "__context": {
+      "data": {
+        "blogMetadata": "acecf23e"
+      },
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "content": "f15f0958"
+  },
+  "/blog/tags-287": {
+    "__comp": "01a85c17",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "__props": "3a2db09e"
+  },
+  "/blog/tags/agents-ff0": {
+    "__comp": "6875c492",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "418b9de5"
+      }
+    ],
+    "__props": "5dc66b13"
+  },
+  "/blog/tags/ai-d2e": {
+    "__comp": "6875c492",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "418b9de5"
+      },
+      {
+        "content": "bc4881af"
+      }
+    ],
+    "__props": "65a6d713"
+  },
+  "/blog/tags/artificial-intelligence-e97": {
+    "__comp": "6875c492",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "418b9de5"
+      }
+    ],
+    "__props": "d1c25b07"
+  },
+  "/blog/tags/automation-226": {
+    "__comp": "6875c492",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "418b9de5"
+      }
+    ],
+    "__props": "ab65eb4f"
+  },
+  "/blog/tags/best-practices-ede": {
+    "__comp": "6875c492",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "b2647f61"
+      }
+    ],
+    "__props": "b37c8625"
+  },
+  "/blog/tags/collaboration-a61": {
+    "__comp": "6875c492",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "110a1923"
+      }
+    ],
+    "__props": "bdf26d57"
+  },
+  "/blog/tags/curriculum-3ce": {
+    "__comp": "6875c492",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "a5ea0f9f"
+      }
+    ],
+    "__props": "a9086dee"
+  },
+  "/blog/tags/deployment-dd8": {
+    "__comp": "6875c492",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "b2647f61"
+      }
+    ],
+    "__props": "c6b4dc09"
+  },
+  "/blog/tags/development-081": {
+    "__comp": "6875c492",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "b2647f61"
+      }
+    ],
+    "__props": "fcad5cc1"
+  },
+  "/blog/tags/education-029": {
+    "__comp": "6875c492",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "a5ea0f9f"
+      },
+      {
+        "content": "bc4881af"
+      }
+    ],
+    "__props": "12ef0105"
+  },
+  "/blog/tags/fundamentals-f6a": {
+    "__comp": "6875c492",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "a5ea0f9f"
+      }
+    ],
+    "__props": "92081643"
+  },
+  "/blog/tags/human-robot-interaction-f24": {
+    "__comp": "6875c492",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "110a1923"
+      }
+    ],
+    "__props": "42d8ac28"
+  },
+  "/blog/tags/interface-design-974": {
+    "__comp": "6875c492",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "110a1923"
+      }
+    ],
+    "__props": "3fb02d8b"
+  },
+  "/blog/tags/platform-a5c": {
+    "__comp": "6875c492",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "bc4881af"
+      }
+    ],
+    "__props": "4e01c0f4"
+  },
+  "/blog/tags/robotics-5ba": {
+    "__comp": "6875c492",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "b2647f61"
+      },
+      {
+        "content": "418b9de5"
+      },
+      {
+        "content": "a5ea0f9f"
+      },
+      {
+        "content": "bc4881af"
+      }
+    ],
+    "__props": "7537a2fe"
+  },
+  "/blog/tags/simulation-62c": {
+    "__comp": "6875c492",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "b2647f61"
+      }
+    ],
+    "__props": "f42c603f"
+  },
+  "/blog/tags/ui-0a0": {
+    "__comp": "6875c492",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "110a1923"
+      }
+    ],
+    "__props": "84783565"
+  },
+  "/blog/tags/ux-7d7": {
+    "__comp": "6875c492",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "110a1923"
+      }
+    ],
+    "__props": "02f91629"
+  },
+  "/routes-1d6": {
+    "__comp": "79423b85",
+    "__context": {
+      "plugin": "a7456010"
+    },
+    "config": "5e9f5e1a"
+  },
+  "/routes-e1c": {
+    "__comp": "38060cce",
+    "__context": {
+      "plugin": "a7456010"
+    },
+    "config": "5e9f5e1a"
+  },
+  "/docs-45e": {
+    "__comp": "5e95c892",
+    "__context": {
+      "plugin": "aba21aa0"
+    }
+  },
+  "/docs-48a": {
+    "__comp": "a7bd4aaa",
+    "__props": "0058b4c6"
+  },
+  "/docs-2e9": {
+    "__comp": "a94703ab"
+  },
+  "/docs/appendices/mathematical-foundations-188": {
+    "__comp": "17896441",
+    "content": "05fee831"
+  },
+  "/docs/appendices/software-tools-b1b": {
+    "__comp": "17896441",
+    "content": "0b403bd7"
+  },
+  "/docs/appendices/standards-a6e": {
+    "__comp": "17896441",
+    "content": "66de3773"
+  },
+  "/docs/appendices/troubleshooting-e74": {
+    "__comp": "17896441",
+    "content": "bd6d8672"
+  },
+  "/docs/applications/education-658": {
+    "__comp": "17896441",
+    "content": "c5c23a3e"
+  },
+  "/docs/applications/healthcare-47e": {
+    "__comp": "17896441",
+    "content": "38e13283"
+  },
+  "/docs/applications/industrial-ce4": {
+    "__comp": "17896441",
+    "content": "d4276579"
+  },
+  "/docs/chapter-1/applications-baa": {
+    "__comp": "17896441",
+    "content": "0d4da338"
+  },
+  "/docs/chapter-1/future-trends-72e": {
+    "__comp": "17896441",
+    "content": "8bb3157c"
+  },
+  "/docs/chapter-1/history-of-robotics-331": {
+    "__comp": "17896441",
+    "content": "1aae69b6"
+  },
+  "/docs/chapter-1/introduction-066": {
+    "__comp": "17896441",
+    "content": "85ccff15"
+  },
+  "/docs/chapter-1/summary-6f7": {
+    "__comp": "17896441",
+    "content": "776fe4b3"
+  },
+  "/docs/chapter-1/types-of-robots-b10": {
+    "__comp": "17896441",
+    "content": "f9473c7d"
+  },
+  "/docs/chapter-10/conclusion-3f6": {
+    "__comp": "17896441",
+    "content": "6eb159b1"
+  },
+  "/docs/chapter-10/emerging-applications-5ba": {
+    "__comp": "17896441",
+    "content": "54f1a004"
+  },
+  "/docs/chapter-10/industrial-applications-b6a": {
+    "__comp": "17896441",
+    "content": "d366a2fe"
+  },
+  "/docs/chapter-10/project-examples-88c": {
+    "__comp": "17896441",
+    "content": "0066fa47"
+  },
+  "/docs/chapter-10/research-platforms-777": {
+    "__comp": "17896441",
+    "content": "c95bbae0"
+  },
+  "/docs/chapter-10/service-robots-5fc": {
+    "__comp": "17896441",
+    "content": "75183b06"
+  },
+  "/docs/chapter-2/actuators-043": {
+    "__comp": "17896441",
+    "content": "9ca23c34"
+  },
+  "/docs/chapter-2/material-selection-cbe": {
+    "__comp": "17896441",
+    "content": "7fb85456"
+  },
+  "/docs/chapter-2/mechanical-components-cbe": {
+    "__comp": "17896441",
+    "content": "357b6f4f"
+  },
+  "/docs/chapter-2/structural-design-ec2": {
+    "__comp": "17896441",
+    "content": "5b37e823"
+  },
+  "/docs/chapter-2/transmission-systems-f06": {
+    "__comp": "17896441",
+    "content": "b5fdd054"
+  },
+  "/docs/chapter-3/basic-electronics-0b8": {
+    "__comp": "17896441",
+    "content": "4c72c8d8"
+  },
+  "/docs/chapter-3/control-circuits-ddf": {
+    "__comp": "17896441",
+    "content": "75e01157"
+  },
+  "/docs/chapter-3/microcontrollers-fec": {
+    "__comp": "17896441",
+    "content": "1b2d56ed"
+  },
+  "/docs/chapter-3/power-systems-b59": {
+    "__comp": "17896441",
+    "content": "386f92db"
+  },
+  "/docs/chapter-3/sensors-3d4": {
+    "__comp": "17896441",
+    "content": "6dab8e7d"
+  },
+  "/docs/chapter-4/debugging-and-troubleshooting-aec": {
+    "__comp": "17896441",
+    "content": "e16a1c6c"
+  },
+  "/docs/chapter-4/development-environments-d5d": {
+    "__comp": "17896441",
+    "content": "505e8243"
+  },
+  "/docs/chapter-4/programming-languages-122": {
+    "__comp": "17896441",
+    "content": "103574b7"
+  },
+  "/docs/chapter-4/simulation-frameworks-fd6": {
+    "__comp": "17896441",
+    "content": "103c1020"
+  },
+  "/docs/chapter-5/computer-vision-for-robotics-5c7": {
+    "__comp": "17896441",
+    "content": "1170e730"
+  },
+  "/docs/chapter-5/lidar-and-range-sensing-863": {
+    "__comp": "17896441",
+    "content": "1991d5fc"
+  },
+  "/docs/chapter-5/sensor-fusion-and-integration-2b1": {
+    "__comp": "17896441",
+    "content": "608aa594"
+  },
+  "/docs/chapter-5/sensor-types-747": {
+    "__comp": "17896441",
+    "content": "4b870569"
+  },
+  "/docs/chapter-6/actuator-systems-aea": {
+    "__comp": "17896441",
+    "content": "cf9fe8dd"
+  },
+  "/docs/chapter-6/control-systems-b4a": {
+    "__comp": "17896441",
+    "content": "86e322e7"
+  },
+  "/docs/chapter-6/motor-control-systems-181": {
+    "__comp": "17896441",
+    "content": "d349ba52"
+  },
+  "/docs/chapter-6/motor-types-5e4": {
+    "__comp": "17896441",
+    "content": "7a5b895a"
+  },
+  "/docs/chapter-7/motion-planning-674": {
+    "__comp": "17896441",
+    "content": "af5d77e5"
+  },
+  "/docs/chapter-7/path-planning-99a": {
+    "__comp": "17896441",
+    "content": "4728b0b9"
+  },
+  "/docs/chapter-7/path-planning-algorithms-6dd": {
+    "__comp": "17896441",
+    "content": "0375d8e3"
+  },
+  "/docs/chapter-7/trajectory-optimization-528": {
+    "__comp": "17896441",
+    "content": "66cce41c"
+  },
+  "/docs/chapter-8/deep-learning-applications-fee": {
+    "__comp": "17896441",
+    "content": "47b535b9"
+  },
+  "/docs/chapter-8/machine-learning-dd5": {
+    "__comp": "17896441",
+    "content": "4061baa2"
+  },
+  "/docs/chapter-8/machine-learning-for-robotics-9cf": {
+    "__comp": "17896441",
+    "content": "4777ed53"
+  },
+  "/docs/chapter-8/neural-networks-in-robotics-f58": {
+    "__comp": "17896441",
+    "content": "de5ca52f"
+  },
+  "/docs/chapter-9/hardware-integration-47d": {
+    "__comp": "17896441",
+    "content": "151e458c"
+  },
+  "/docs/chapter-9/human-robot-interaction-861": {
+    "__comp": "17896441",
+    "content": "163c8332"
+  },
+  "/docs/chapter-9/robotics-security-and-privacy-88d": {
+    "__comp": "17896441",
+    "content": "ada63b32"
+  },
+  "/docs/chapter-9/robotics-software-architectures-7c4": {
+    "__comp": "17896441",
+    "content": "834248cd"
+  },
+  "/docs/future/challenges-8b3": {
+    "__comp": "17896441",
+    "content": "a5654024"
+  },
+  "/docs/future/ethics-451": {
+    "__comp": "17896441",
+    "content": "4430d10c"
+  },
+  "/docs/future/opportunities-7d3": {
+    "__comp": "17896441",
+    "content": "a25be438"
+  },
+  "/docs/humanoid-robotics/basics-da4": {
+    "__comp": "17896441",
+    "content": "c1fb2b8e"
+  },
+  "/docs/humanoid-robotics/kinematics-3fe": {
+    "__comp": "17896441",
+    "content": "431812b3"
+  },
+  "/docs/humanoid-robotics/locomotion-406": {
+    "__comp": "17896441",
+    "content": "12de0b3b"
+  },
+  "/docs/humanoid-robotics/manipulation-e6a": {
+    "__comp": "17896441",
+    "content": "47ce0ff9"
+  },
+  "/docs/intro-61d": {
+    "__comp": "17896441",
+    "content": "0e384e19"
+  },
+  "/docs/mcp/control-systems-982": {
+    "__comp": "17896441",
+    "content": "3632911f"
+  },
+  "/docs/mcp/motion-planning-5d2": {
+    "__comp": "17896441",
+    "content": "c94e4f4f"
+  },
+  "/docs/mcp/physical-ai-basics-4eb": {
+    "__comp": "17896441",
+    "content": "df9dd505"
+  },
+  "/docs/mcp/rag-chatbot-0fd": {
+    "__comp": "17896441",
+    "content": "61dc10d1"
+  },
+  "/docs/mcp/vector-database-613": {
+    "__comp": "17896441",
+    "content": "1485f05b"
+  },
+  "/docs/overview-3eb": {
+    "__comp": "17896441",
+    "content": "1db64337"
+  },
+  "/docs/physical-ai/actuation-and-control-096": {
+    "__comp": "17896441",
+    "content": "bdd40e2c"
+  },
+  "/docs/physical-ai/introduction-80a": {
+    "__comp": "17896441",
+    "content": "b4684a14"
+  },
+  "/docs/physical-ai/learning-algorithms-007": {
+    "__comp": "17896441",
+    "content": "c7a68f09"
+  },
+  "/docs/physical-ai/sensors-and-perception-a4d": {
+    "__comp": "17896441",
+    "content": "53456239"
+  },
+  "/-2e1": {
+    "__comp": "c4f5d8e4",
+    "__context": {
+      "plugin": "a7456010"
+    },
+    "config": "5e9f5e1a"
+  }
+}

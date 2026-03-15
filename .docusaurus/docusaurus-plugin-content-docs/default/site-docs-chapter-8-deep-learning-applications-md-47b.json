@@ -1,0 +1,27 @@
+{
+  "id": "chapter-8/deep-learning-applications",
+  "title": "Deep Learning Applications in Robotics",
+  "description": "Introduction",
+  "source": "@site/docs/chapter-8/deep-learning-applications.md",
+  "sourceDirName": "chapter-8",
+  "slug": "/chapter-8/deep-learning-applications",
+  "permalink": "/docs/chapter-8/deep-learning-applications",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-8/deep-learning-applications.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Machine Learning for Robotics",
+    "permalink": "/docs/chapter-8/machine-learning-for-robotics"
+  },
+  "next": {
+    "title": "Neural Networks in Robotics",
+    "permalink": "/docs/chapter-8/neural-networks-in-robotics"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "chapter-2/material-selection",
+  "title": "Chapter 2: Mechanical Design - Material Selection",
+  "description": "Overview",
+  "source": "@site/docs/chapter-2/material-selection.md",
+  "sourceDirName": "chapter-2",
+  "slug": "/chapter-2/material-selection",
+  "permalink": "/docs/chapter-2/material-selection",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-2/material-selection.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Material Selection"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Structural Design",
+    "permalink": "/docs/chapter-2/structural-design"
+  },
+  "next": {
+    "title": "Basic Electronics",
+    "permalink": "/docs/chapter-3/basic-electronics"
+  }
+}

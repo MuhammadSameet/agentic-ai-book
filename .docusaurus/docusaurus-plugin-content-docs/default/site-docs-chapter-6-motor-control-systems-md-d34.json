@@ -1,0 +1,27 @@
+{
+  "id": "chapter-6/motor-control-systems",
+  "title": "Motor Control Systems",
+  "description": "Introduction",
+  "source": "@site/docs/chapter-6/motor-control-systems.md",
+  "sourceDirName": "chapter-6",
+  "slug": "/chapter-6/motor-control-systems",
+  "permalink": "/docs/chapter-6/motor-control-systems",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-6/motor-control-systems.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Motor Types",
+    "permalink": "/docs/chapter-6/motor-types"
+  },
+  "next": {
+    "title": "Actuator Systems",
+    "permalink": "/docs/chapter-6/actuator-systems"
+  }
+}

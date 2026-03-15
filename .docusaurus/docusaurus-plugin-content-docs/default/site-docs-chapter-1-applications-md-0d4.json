@@ -1,0 +1,26 @@
+{
+  "id": "chapter-1/applications",
+  "title": "Applications of Robotics",
+  "description": "Industrial Applications",
+  "source": "@site/docs/chapter-1/applications.md",
+  "sourceDirName": "chapter-1",
+  "slug": "/chapter-1/applications",
+  "permalink": "/docs/chapter-1/applications",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-1/applications.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Applications of Robotics"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Types of Robots",
+    "permalink": "/docs/chapter-1/types-of-robots"
+  },
+  "next": {
+    "title": "Future Trends in Robotics",
+    "permalink": "/docs/chapter-1/future-trends"
+  }
+}

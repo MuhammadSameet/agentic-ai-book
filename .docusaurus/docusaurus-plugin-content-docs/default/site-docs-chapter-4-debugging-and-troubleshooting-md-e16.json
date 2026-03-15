@@ -1,0 +1,27 @@
+{
+  "id": "chapter-4/debugging-and-troubleshooting",
+  "title": "Debugging and Troubleshooting Robotics Code",
+  "description": "Introduction",
+  "source": "@site/docs/chapter-4/debugging-and-troubleshooting.md",
+  "sourceDirName": "chapter-4",
+  "slug": "/chapter-4/debugging-and-troubleshooting",
+  "permalink": "/docs/chapter-4/debugging-and-troubleshooting",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-4/debugging-and-troubleshooting.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Simulation Frameworks and Virtual Testing",
+    "permalink": "/docs/chapter-4/simulation-frameworks"
+  },
+  "next": {
+    "title": "Sensor Types",
+    "permalink": "/docs/chapter-5/sensor-types"
+  }
+}

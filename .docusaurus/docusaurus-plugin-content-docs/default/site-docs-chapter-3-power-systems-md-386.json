@@ -1,0 +1,26 @@
+{
+  "id": "chapter-3/power-systems",
+  "title": "Chapter 3: Electronics & Circuits - Power Systems",
+  "description": "Overview",
+  "source": "@site/docs/chapter-3/power-systems.md",
+  "sourceDirName": "chapter-3",
+  "slug": "/chapter-3/power-systems",
+  "permalink": "/docs/chapter-3/power-systems",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-3/power-systems.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Power Systems"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Basic Electronics",
+    "permalink": "/docs/chapter-3/basic-electronics"
+  },
+  "next": {
+    "title": "Control Circuits",
+    "permalink": "/docs/chapter-3/control-circuits"
+  }
+}

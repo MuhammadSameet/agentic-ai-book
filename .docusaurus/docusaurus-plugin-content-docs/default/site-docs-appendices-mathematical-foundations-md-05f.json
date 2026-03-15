@@ -1,0 +1,26 @@
+{
+  "id": "appendices/mathematical-foundations",
+  "title": "Appendices: Mathematical Foundations for Robotics",
+  "description": "Overview",
+  "source": "@site/docs/appendices/mathematical-foundations.md",
+  "sourceDirName": "appendices",
+  "slug": "/appendices/mathematical-foundations",
+  "permalink": "/docs/appendices/mathematical-foundations",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/appendices/mathematical-foundations.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Mathematical Foundations"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Conclusion",
+    "permalink": "/docs/chapter-10/conclusion"
+  },
+  "next": {
+    "title": "Software Tools",
+    "permalink": "/docs/appendices/software-tools"
+  }
+}

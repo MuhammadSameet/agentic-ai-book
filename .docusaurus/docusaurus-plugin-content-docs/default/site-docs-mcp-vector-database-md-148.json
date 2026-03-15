@@ -1,0 +1,26 @@
+{
+  "id": "mcp/vector-database",
+  "title": "Vector Database MCP Server",
+  "description": "Qdrant vector database for semantic search and embeddings",
+  "source": "@site/docs/mcp/vector-database.md",
+  "sourceDirName": "mcp",
+  "slug": "/mcp/vector-database",
+  "permalink": "/docs/mcp/vector-database",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/mcp/vector-database.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_label": "Vector Database",
+    "sidebar_position": 5,
+    "title": "Vector Database MCP Server",
+    "description": "Qdrant vector database for semantic search and embeddings"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "RAG Chatbot",
+    "permalink": "/docs/mcp/rag-chatbot"
+  }
+}

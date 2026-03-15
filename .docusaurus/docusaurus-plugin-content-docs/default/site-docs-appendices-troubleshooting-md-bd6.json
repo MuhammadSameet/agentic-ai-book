@@ -1,0 +1,26 @@
+{
+  "id": "appendices/troubleshooting",
+  "title": "Appendices: Troubleshooting Guide for Robotics",
+  "description": "Overview",
+  "source": "@site/docs/appendices/troubleshooting.md",
+  "sourceDirName": "appendices",
+  "slug": "/appendices/troubleshooting",
+  "permalink": "/docs/appendices/troubleshooting",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/appendices/troubleshooting.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Troubleshooting"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Standards",
+    "permalink": "/docs/appendices/standards"
+  },
+  "next": {
+    "title": "Physical AI Basics",
+    "permalink": "/docs/mcp/physical-ai-basics"
+  }
+}

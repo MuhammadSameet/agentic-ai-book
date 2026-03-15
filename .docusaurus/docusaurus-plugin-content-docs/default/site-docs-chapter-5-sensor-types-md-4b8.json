@@ -1,0 +1,26 @@
+{
+  "id": "chapter-5/sensor-types",
+  "title": "Chapter 5: Sensors & Perception - Sensor Types",
+  "description": "Overview",
+  "source": "@site/docs/chapter-5/sensor-types.md",
+  "sourceDirName": "chapter-5",
+  "slug": "/chapter-5/sensor-types",
+  "permalink": "/docs/chapter-5/sensor-types",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-5/sensor-types.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Sensor Types"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Debugging and Troubleshooting Robotics Code",
+    "permalink": "/docs/chapter-4/debugging-and-troubleshooting"
+  },
+  "next": {
+    "title": "Sensor Fusion and Integration",
+    "permalink": "/docs/chapter-5/sensor-fusion-and-integration"
+  }
+}

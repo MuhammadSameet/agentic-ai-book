@@ -1,0 +1,26 @@
+{
+  "id": "chapter-3/control-circuits",
+  "title": "Chapter 3: Electronics & Circuits - Control Circuits",
+  "description": "Overview",
+  "source": "@site/docs/chapter-3/control-circuits.md",
+  "sourceDirName": "chapter-3",
+  "slug": "/chapter-3/control-circuits",
+  "permalink": "/docs/chapter-3/control-circuits",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-3/control-circuits.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Control Circuits"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Power Systems",
+    "permalink": "/docs/chapter-3/power-systems"
+  },
+  "next": {
+    "title": "Sensors",
+    "permalink": "/docs/chapter-3/sensors"
+  }
+}

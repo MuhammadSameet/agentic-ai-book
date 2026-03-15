@@ -1,0 +1,26 @@
+{
+  "id": "chapter-2/structural-design",
+  "title": "Chapter 2: Mechanical Design - Structural Design",
+  "description": "Overview",
+  "source": "@site/docs/chapter-2/structural-design.md",
+  "sourceDirName": "chapter-2",
+  "slug": "/chapter-2/structural-design",
+  "permalink": "/docs/chapter-2/structural-design",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-2/structural-design.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Structural Design"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Transmission Systems",
+    "permalink": "/docs/chapter-2/transmission-systems"
+  },
+  "next": {
+    "title": "Material Selection",
+    "permalink": "/docs/chapter-2/material-selection"
+  }
+}

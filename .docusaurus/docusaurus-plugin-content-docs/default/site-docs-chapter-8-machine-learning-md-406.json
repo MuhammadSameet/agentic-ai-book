@@ -1,0 +1,17 @@
+{
+  "id": "chapter-8/machine-learning",
+  "title": "Chapter 8: Artificial Intelligence - Machine Learning",
+  "description": "Overview",
+  "source": "@site/docs/chapter-8/machine-learning.md",
+  "sourceDirName": "chapter-8",
+  "slug": "/chapter-8/machine-learning",
+  "permalink": "/docs/chapter-8/machine-learning",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-8/machine-learning.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Machine Learning"
+  }
+}

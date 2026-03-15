@@ -1,0 +1,60 @@
+{
+  "permalink": "/blog/introducing-robotics-platform",
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/blog/2026-01-01-introducing-robotics-platform.md",
+  "source": "@site/blog/2026-01-01-introducing-robotics-platform.md",
+  "title": "Introducing the Robotics Platform - Complete Education & AI-Agent Ecosystem",
+  "description": "Welcome to the Robotics Platform, a complete education and AI-agent ecosystem designed to revolutionize how we learn about and develop robotics, artificial intelligence, and agent systems. This platform represents a paradigm shift from traditional web applications to an AI-native educational experience that combines comprehensive robotics education with intelligent learning assistance.",
+  "date": "2026-01-01T00:00:00.000Z",
+  "tags": [
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/blog/tags/robotics"
+    },
+    {
+      "inline": true,
+      "label": "ai",
+      "permalink": "/blog/tags/ai"
+    },
+    {
+      "inline": true,
+      "label": "education",
+      "permalink": "/blog/tags/education"
+    },
+    {
+      "inline": true,
+      "label": "platform",
+      "permalink": "/blog/tags/platform"
+    }
+  ],
+  "readingTime": 1.63,
+  "hasTruncateMarker": false,
+  "authors": [
+    {
+      "name": "Robotics Platform Team",
+      "title": "Creators of the AI-Native Robotics Platform",
+      "url": "https://github.com/panaversity/robotics-textbook",
+      "imageURL": "https://github.com/panaversity.png",
+      "key": "robotics-team",
+      "page": null
+    }
+  ],
+  "frontMatter": {
+    "slug": "introducing-robotics-platform",
+    "title": "Introducing the Robotics Platform - Complete Education & AI-Agent Ecosystem",
+    "authors": [
+      "robotics-team"
+    ],
+    "tags": [
+      "robotics",
+      "ai",
+      "education",
+      "platform"
+    ]
+  },
+  "unlisted": false,
+  "prevItem": {
+    "title": "Fundamentals of Robotics Education - Core Concepts and Principles",
+    "permalink": "/blog/fundamentals-of-robotics-education"
+  }
+}

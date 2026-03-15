@@ -1,0 +1,30 @@
+{
+  "id": "mcp/physical-ai-basics",
+  "title": "Physical AI Basics MCP Server",
+  "description": "MCP server for fundamental Physical AI concepts and explanations",
+  "source": "@site/docs/mcp/physical-ai-basics.md",
+  "sourceDirName": "mcp",
+  "slug": "/mcp/physical-ai-basics",
+  "permalink": "/docs/mcp/physical-ai-basics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/mcp/physical-ai-basics.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_label": "Physical AI Basics",
+    "sidebar_position": 1,
+    "title": "Physical AI Basics MCP Server",
+    "description": "MCP server for fundamental Physical AI concepts and explanations"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Troubleshooting",
+    "permalink": "/docs/appendices/troubleshooting"
+  },
+  "next": {
+    "title": "Motion Planning",
+    "permalink": "/docs/mcp/motion-planning"
+  }
+}

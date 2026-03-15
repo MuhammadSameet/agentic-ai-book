@@ -1,0 +1,35 @@
+{
+  "title": "Recent posts",
+  "items": [
+    {
+      "title": "Human-Robot Interaction Techniques - Designing Intuitive Robot Interfaces",
+      "permalink": "/blog/human-robot-interaction-techniques",
+      "unlisted": false,
+      "date": "2026-01-05T00:00:00.000Z"
+    },
+    {
+      "title": "Robotics Simulation Best Practices - From Development to Deployment",
+      "permalink": "/blog/robotics-simulation-best-practices",
+      "unlisted": false,
+      "date": "2026-01-04T00:00:00.000Z"
+    },
+    {
+      "title": "AI Agents in Robotics - Intelligence Meets Automation",
+      "permalink": "/blog/ai-agents-in-robotics",
+      "unlisted": false,
+      "date": "2026-01-03T00:00:00.000Z"
+    },
+    {
+      "title": "Fundamentals of Robotics Education - Core Concepts and Principles",
+      "permalink": "/blog/fundamentals-of-robotics-education",
+      "unlisted": false,
+      "date": "2026-01-02T00:00:00.000Z"
+    },
+    {
+      "title": "Introducing the Robotics Platform - Complete Education & AI-Agent Ecosystem",
+      "permalink": "/blog/introducing-robotics-platform",
+      "unlisted": false,
+      "date": "2026-01-01T00:00:00.000Z"
+    }
+  ]
+}

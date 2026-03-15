@@ -1,0 +1,26 @@
+{
+  "id": "physical-ai/actuation-and-control",
+  "title": "Actuation and Control in Physical AI",
+  "description": "Overview",
+  "source": "@site/docs/physical-ai/actuation-and-control.md",
+  "sourceDirName": "physical-ai",
+  "slug": "/physical-ai/actuation-and-control",
+  "permalink": "/docs/physical-ai/actuation-and-control",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/physical-ai/actuation-and-control.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Actuation and Control"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Sensors and Perception",
+    "permalink": "/docs/physical-ai/sensors-and-perception"
+  },
+  "next": {
+    "title": "Learning Algorithms",
+    "permalink": "/docs/physical-ai/learning-algorithms"
+  }
+}

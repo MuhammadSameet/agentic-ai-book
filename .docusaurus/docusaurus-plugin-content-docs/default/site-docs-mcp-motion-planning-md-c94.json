@@ -1,0 +1,30 @@
+{
+  "id": "mcp/motion-planning",
+  "title": "Motion Planning MCP Server",
+  "description": "MCP server for robotics motion planning concepts and algorithms",
+  "source": "@site/docs/mcp/motion-planning.md",
+  "sourceDirName": "mcp",
+  "slug": "/mcp/motion-planning",
+  "permalink": "/docs/mcp/motion-planning",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/mcp/motion-planning.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_label": "Motion Planning",
+    "sidebar_position": 2,
+    "title": "Motion Planning MCP Server",
+    "description": "MCP server for robotics motion planning concepts and algorithms"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Physical AI Basics",
+    "permalink": "/docs/mcp/physical-ai-basics"
+  },
+  "next": {
+    "title": "Control Systems",
+    "permalink": "/docs/mcp/control-systems"
+  }
+}

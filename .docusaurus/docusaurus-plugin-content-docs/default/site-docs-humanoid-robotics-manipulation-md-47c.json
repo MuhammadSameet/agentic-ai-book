@@ -1,0 +1,26 @@
+{
+  "id": "humanoid-robotics/manipulation",
+  "title": "Manipulation in Humanoid Robotics",
+  "description": "Overview",
+  "source": "@site/docs/humanoid-robotics/manipulation.md",
+  "sourceDirName": "humanoid-robotics",
+  "slug": "/humanoid-robotics/manipulation",
+  "permalink": "/docs/humanoid-robotics/manipulation",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/humanoid-robotics/manipulation.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Manipulation"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Locomotion",
+    "permalink": "/docs/humanoid-robotics/locomotion"
+  },
+  "next": {
+    "title": "Introduction to Robotics",
+    "permalink": "/docs/chapter-1/introduction"
+  }
+}

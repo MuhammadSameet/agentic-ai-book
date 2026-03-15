@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "buildCommand": "cd frontend && npm install && npm run build",
+  "outputDirectory": "frontend/build",
+  "devCommand": "cd frontend && npm run start",
+  "installCommand": "cd frontend && npm install",
+  "framework": "docusaurus",
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "test-backend-production-050c.up.railway.app"
+    }
+  ]
+}

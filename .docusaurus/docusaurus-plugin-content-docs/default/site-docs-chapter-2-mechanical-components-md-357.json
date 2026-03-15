@@ -1,0 +1,26 @@
+{
+  "id": "chapter-2/mechanical-components",
+  "title": "Chapter 2: Mechanical Design - Mechanical Components",
+  "description": "Overview",
+  "source": "@site/docs/chapter-2/mechanical-components.md",
+  "sourceDirName": "chapter-2",
+  "slug": "/chapter-2/mechanical-components",
+  "permalink": "/docs/chapter-2/mechanical-components",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-2/mechanical-components.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Mechanical Components"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 1 Summary",
+    "permalink": "/docs/chapter-1/summary"
+  },
+  "next": {
+    "title": "Actuators",
+    "permalink": "/docs/chapter-2/actuators"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "physical-ai/sensors-and-perception",
+  "title": "Sensors and Perception in Physical AI",
+  "description": "Overview",
+  "source": "@site/docs/physical-ai/sensors-and-perception.md",
+  "sourceDirName": "physical-ai",
+  "slug": "/physical-ai/sensors-and-perception",
+  "permalink": "/docs/physical-ai/sensors-and-perception",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/physical-ai/sensors-and-perception.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Sensors and Perception"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Introduction to Physical AI",
+    "permalink": "/docs/physical-ai/introduction"
+  },
+  "next": {
+    "title": "Actuation and Control",
+    "permalink": "/docs/physical-ai/actuation-and-control"
+  }
+}

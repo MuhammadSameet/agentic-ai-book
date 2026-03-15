@@ -1,0 +1,26 @@
+{
+  "id": "chapter-2/actuators",
+  "title": "Chapter 2: Mechanical Design - Actuators",
+  "description": "Overview",
+  "source": "@site/docs/chapter-2/actuators.md",
+  "sourceDirName": "chapter-2",
+  "slug": "/chapter-2/actuators",
+  "permalink": "/docs/chapter-2/actuators",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-2/actuators.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Actuators"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Mechanical Components",
+    "permalink": "/docs/chapter-2/mechanical-components"
+  },
+  "next": {
+    "title": "Transmission Systems",
+    "permalink": "/docs/chapter-2/transmission-systems"
+  }
+}

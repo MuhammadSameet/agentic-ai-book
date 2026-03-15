@@ -1,0 +1,26 @@
+{
+  "id": "appendices/standards",
+  "title": "Appendices: Standards for Robotics",
+  "description": "Overview",
+  "source": "@site/docs/appendices/standards.md",
+  "sourceDirName": "appendices",
+  "slug": "/appendices/standards",
+  "permalink": "/docs/appendices/standards",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/appendices/standards.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Standards"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Software Tools",
+    "permalink": "/docs/appendices/software-tools"
+  },
+  "next": {
+    "title": "Troubleshooting",
+    "permalink": "/docs/appendices/troubleshooting"
+  }
+}

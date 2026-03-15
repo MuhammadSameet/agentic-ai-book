@@ -1,0 +1,26 @@
+{
+  "id": "chapter-1/types-of-robots",
+  "title": "Types of Robots",
+  "description": "Classification by Application",
+  "source": "@site/docs/chapter-1/types-of-robots.md",
+  "sourceDirName": "chapter-1",
+  "slug": "/chapter-1/types-of-robots",
+  "permalink": "/docs/chapter-1/types-of-robots",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-1/types-of-robots.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Types of Robots"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "History of Robotics",
+    "permalink": "/docs/chapter-1/history-of-robotics"
+  },
+  "next": {
+    "title": "Applications of Robotics",
+    "permalink": "/docs/chapter-1/applications"
+  }
+}

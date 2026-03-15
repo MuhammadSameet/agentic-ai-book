@@ -1,0 +1,26 @@
+{
+  "id": "chapter-10/service-robots",
+  "title": "Service Robots",
+  "description": "Service robots are designed to perform useful tasks for humans or equipment, excluding industrial automation applications. This chapter explores the design, implementation, and applications of service robots in various domains.",
+  "source": "@site/docs/chapter-10/service-robots.md",
+  "sourceDirName": "chapter-10",
+  "slug": "/chapter-10/service-robots",
+  "permalink": "/docs/chapter-10/service-robots",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-10/service-robots.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Service Robots"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Robotics Security and Privacy",
+    "permalink": "/docs/chapter-9/robotics-security-and-privacy"
+  },
+  "next": {
+    "title": "Research Platforms",
+    "permalink": "/docs/chapter-10/research-platforms"
+  }
+}

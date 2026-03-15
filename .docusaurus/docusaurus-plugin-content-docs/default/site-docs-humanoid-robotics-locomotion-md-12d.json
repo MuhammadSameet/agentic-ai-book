@@ -1,0 +1,26 @@
+{
+  "id": "humanoid-robotics/locomotion",
+  "title": "Locomotion in Humanoid Robotics",
+  "description": "Overview",
+  "source": "@site/docs/humanoid-robotics/locomotion.md",
+  "sourceDirName": "humanoid-robotics",
+  "slug": "/humanoid-robotics/locomotion",
+  "permalink": "/docs/humanoid-robotics/locomotion",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/humanoid-robotics/locomotion.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Locomotion"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Kinematics",
+    "permalink": "/docs/humanoid-robotics/kinematics"
+  },
+  "next": {
+    "title": "Manipulation",
+    "permalink": "/docs/humanoid-robotics/manipulation"
+  }
+}

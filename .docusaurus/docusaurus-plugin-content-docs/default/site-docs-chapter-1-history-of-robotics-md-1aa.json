@@ -1,0 +1,26 @@
+{
+  "id": "chapter-1/history-of-robotics",
+  "title": "History of Robotics",
+  "description": "Ancient Origins",
+  "source": "@site/docs/chapter-1/history-of-robotics.md",
+  "sourceDirName": "chapter-1",
+  "slug": "/chapter-1/history-of-robotics",
+  "permalink": "/docs/chapter-1/history-of-robotics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-1/history-of-robotics.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "History of Robotics"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Introduction to Robotics",
+    "permalink": "/docs/chapter-1/introduction"
+  },
+  "next": {
+    "title": "Types of Robots",
+    "permalink": "/docs/chapter-1/types-of-robots"
+  }
+}

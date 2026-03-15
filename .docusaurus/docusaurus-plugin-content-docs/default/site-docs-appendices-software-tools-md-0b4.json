@@ -1,0 +1,26 @@
+{
+  "id": "appendices/software-tools",
+  "title": "Appendices: Software Tools for Robotics",
+  "description": "Overview",
+  "source": "@site/docs/appendices/software-tools.md",
+  "sourceDirName": "appendices",
+  "slug": "/appendices/software-tools",
+  "permalink": "/docs/appendices/software-tools",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/appendices/software-tools.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Software Tools"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Mathematical Foundations",
+    "permalink": "/docs/appendices/mathematical-foundations"
+  },
+  "next": {
+    "title": "Standards",
+    "permalink": "/docs/appendices/standards"
+  }
+}

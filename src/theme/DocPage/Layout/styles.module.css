@@ -1,0 +1,22 @@
+.docPage {
+  width: 100%;
+  max-width: 100%;
+}
+
+.sidebarContainer {
+  max-width: 260px;
+}
+
+.docWithSidebar {
+  max-width: calc(100% - 260px);
+}
+
+@media (max-width: 996px) {
+  .sidebarContainer {
+    display: none;
+  }
+
+  .docWithSidebar {
+    max-width: 100%;
+  }
+}

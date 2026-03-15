@@ -1,0 +1,26 @@
+{
+  "id": "chapter-6/motor-types",
+  "title": "Chapter 6: Actuators & Manipulation - Motor Types",
+  "description": "Overview",
+  "source": "@site/docs/chapter-6/motor-types.md",
+  "sourceDirName": "chapter-6",
+  "slug": "/chapter-6/motor-types",
+  "permalink": "/docs/chapter-6/motor-types",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-6/motor-types.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Motor Types"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "LiDAR and Range Sensing",
+    "permalink": "/docs/chapter-5/lidar-and-range-sensing"
+  },
+  "next": {
+    "title": "Motor Control Systems",
+    "permalink": "/docs/chapter-6/motor-control-systems"
+  }
+}

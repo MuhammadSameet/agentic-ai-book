@@ -1,0 +1,27 @@
+{
+  "id": "chapter-5/lidar-and-range-sensing",
+  "title": "LiDAR and Range Sensing",
+  "description": "Introduction",
+  "source": "@site/docs/chapter-5/lidar-and-range-sensing.md",
+  "sourceDirName": "chapter-5",
+  "slug": "/chapter-5/lidar-and-range-sensing",
+  "permalink": "/docs/chapter-5/lidar-and-range-sensing",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-5/lidar-and-range-sensing.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Computer Vision for Robotics",
+    "permalink": "/docs/chapter-5/computer-vision-for-robotics"
+  },
+  "next": {
+    "title": "Motor Types",
+    "permalink": "/docs/chapter-6/motor-types"
+  }
+}

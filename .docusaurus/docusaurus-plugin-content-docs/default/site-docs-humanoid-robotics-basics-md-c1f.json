@@ -1,0 +1,26 @@
+{
+  "id": "humanoid-robotics/basics",
+  "title": "Humanoid Robotics Basics",
+  "description": "Overview",
+  "source": "@site/docs/humanoid-robotics/basics.md",
+  "sourceDirName": "humanoid-robotics",
+  "slug": "/humanoid-robotics/basics",
+  "permalink": "/docs/humanoid-robotics/basics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/humanoid-robotics/basics.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Humanoid Robotics Basics"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Learning Algorithms",
+    "permalink": "/docs/physical-ai/learning-algorithms"
+  },
+  "next": {
+    "title": "Kinematics",
+    "permalink": "/docs/humanoid-robotics/kinematics"
+  }
+}

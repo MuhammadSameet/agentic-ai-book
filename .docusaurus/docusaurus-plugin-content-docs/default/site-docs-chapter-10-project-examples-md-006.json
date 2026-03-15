@@ -1,0 +1,26 @@
+{
+  "id": "chapter-10/project-examples",
+  "title": "Project Examples",
+  "description": "This chapter presents practical examples of robotics projects across various domains and complexity levels. These examples demonstrate the application of concepts discussed in previous chapters and provide concrete implementations that readers can study, modify, and extend for their own projects.",
+  "source": "@site/docs/chapter-10/project-examples.md",
+  "sourceDirName": "chapter-10",
+  "slug": "/chapter-10/project-examples",
+  "permalink": "/docs/chapter-10/project-examples",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-10/project-examples.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Project Examples"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Emerging Applications",
+    "permalink": "/docs/chapter-10/emerging-applications"
+  },
+  "next": {
+    "title": "Conclusion",
+    "permalink": "/docs/chapter-10/conclusion"
+  }
+}

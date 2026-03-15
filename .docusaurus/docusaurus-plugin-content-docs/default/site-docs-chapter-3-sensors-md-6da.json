@@ -1,0 +1,26 @@
+{
+  "id": "chapter-3/sensors",
+  "title": "Chapter 3: Electronics & Circuits - Sensors",
+  "description": "Overview",
+  "source": "@site/docs/chapter-3/sensors.md",
+  "sourceDirName": "chapter-3",
+  "slug": "/chapter-3/sensors",
+  "permalink": "/docs/chapter-3/sensors",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-3/sensors.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Sensors"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Control Circuits",
+    "permalink": "/docs/chapter-3/control-circuits"
+  },
+  "next": {
+    "title": "Microcontroller Architectures and Integration",
+    "permalink": "/docs/chapter-3/microcontrollers"
+  }
+}

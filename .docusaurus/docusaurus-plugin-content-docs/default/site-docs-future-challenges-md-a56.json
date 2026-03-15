@@ -1,0 +1,17 @@
+{
+  "id": "future/challenges",
+  "title": "Future Challenges",
+  "description": "This section discusses future challenges in Physical AI and Humanoid Robotics.",
+  "source": "@site/docs/future/challenges.md",
+  "sourceDirName": "future",
+  "slug": "/future/challenges",
+  "permalink": "/docs/future/challenges",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/future/challenges.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Future Challenges"
+  }
+}

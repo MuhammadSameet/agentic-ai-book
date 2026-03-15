@@ -1,0 +1,26 @@
+{
+  "id": "chapter-1/future-trends",
+  "title": "Future Trends in Robotics",
+  "description": "Artificial Intelligence Integration",
+  "source": "@site/docs/chapter-1/future-trends.md",
+  "sourceDirName": "chapter-1",
+  "slug": "/chapter-1/future-trends",
+  "permalink": "/docs/chapter-1/future-trends",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-1/future-trends.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Future Trends in Robotics"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Applications of Robotics",
+    "permalink": "/docs/chapter-1/applications"
+  },
+  "next": {
+    "title": "Chapter 1 Summary",
+    "permalink": "/docs/chapter-1/summary"
+  }
+}

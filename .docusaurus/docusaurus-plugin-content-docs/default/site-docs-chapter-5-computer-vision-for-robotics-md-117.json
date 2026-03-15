@@ -1,0 +1,27 @@
+{
+  "id": "chapter-5/computer-vision-for-robotics",
+  "title": "Computer Vision for Robotics",
+  "description": "Introduction",
+  "source": "@site/docs/chapter-5/computer-vision-for-robotics.md",
+  "sourceDirName": "chapter-5",
+  "slug": "/chapter-5/computer-vision-for-robotics",
+  "permalink": "/docs/chapter-5/computer-vision-for-robotics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-5/computer-vision-for-robotics.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Sensor Fusion and Integration",
+    "permalink": "/docs/chapter-5/sensor-fusion-and-integration"
+  },
+  "next": {
+    "title": "LiDAR and Range Sensing",
+    "permalink": "/docs/chapter-5/lidar-and-range-sensing"
+  }
+}

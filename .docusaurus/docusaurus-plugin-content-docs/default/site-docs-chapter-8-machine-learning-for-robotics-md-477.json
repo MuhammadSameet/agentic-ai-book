@@ -1,0 +1,27 @@
+{
+  "id": "chapter-8/machine-learning-for-robotics",
+  "title": "Machine Learning for Robotics",
+  "description": "Introduction",
+  "source": "@site/docs/chapter-8/machine-learning-for-robotics.md",
+  "sourceDirName": "chapter-8",
+  "slug": "/chapter-8/machine-learning-for-robotics",
+  "permalink": "/docs/chapter-8/machine-learning-for-robotics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-8/machine-learning-for-robotics.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Trajectory Optimization",
+    "permalink": "/docs/chapter-7/trajectory-optimization"
+  },
+  "next": {
+    "title": "Deep Learning Applications in Robotics",
+    "permalink": "/docs/chapter-8/deep-learning-applications"
+  }
+}

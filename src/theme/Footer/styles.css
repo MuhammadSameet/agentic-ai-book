@@ -1,0 +1,131 @@
+.footer {
+  padding: 3rem 0 2rem 0;
+  background: var(--ifm-footer-background-color) !important;
+  color: var(--ifm-text-color-inverse);
+  border-top: 1px solid var(--ifm-border-color);
+}
+
+.footer__title {
+  color: var(--ifm-color-primary);
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.footer__link-item {
+  color: var(--ifm-text-color-inverse);
+  transition: all 0.25s ease;
+  display: block;
+  margin-bottom: 0.5rem;
+  text-decoration: none;
+}
+
+.footer__link-item:hover {
+  color: var(--ifm-color-primary-light);
+  transform: translateX(4px);
+  text-decoration: none;
+}
+
+.footer__items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer__item {
+  margin-bottom: 0.5rem;
+  list-style: none;
+}
+
+.footer__item::before {
+  display: none !important;
+}
+
+.footer__item li {
+  list-style: none;
+}
+
+.footer__copyright {
+  color: var(--ifm-text-color-secondary);
+  font-size: 0.9rem;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--ifm-border-color);
+}
+
+/* Responsive footer for smaller screens */
+@media (max-width: 996px) {
+  .footer__links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+  }
+
+  .footer .col {
+    flex: 1;
+    margin-bottom: 2rem;
+  }
+
+  .footer .col:last-child {
+    margin-bottom: 0;
+  }
+
+  .footer__title {
+    font-size: 0.9rem;
+  }
+
+  .footer__link-item {
+    font-size: 0.9rem;
+  }
+}
+
+/* Even smaller screens */
+@media (max-width: 768px) {
+  .footer {
+    padding: 2rem 0 1.5rem 0;
+  }
+
+  .footer__links {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .footer .col {
+    margin-bottom: 1.5rem;
+  }
+
+  .footer__copyright {
+    font-size: 0.8rem;
+  }
+}
+
+/* Very small screens */
+@media (max-width: 480px) {
+  .footer {
+    padding: 1.5rem 0 1rem 0;
+  }
+
+  .footer__title {
+    font-size: 0.85rem;
+    margin-bottom: 1rem;
+  }
+
+  .footer__link-item {
+    font-size: 0.8rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .footer__copyright {
+    font-size: 0.75rem;
+    padding: 0 1rem;
+  }
+}
+
+/* Accessibility */
+.footer__link-item:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}

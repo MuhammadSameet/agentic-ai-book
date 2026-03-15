@@ -1,0 +1,27 @@
+{
+  "id": "chapter-9/robotics-software-architectures",
+  "title": "Robotics Software Architectures",
+  "description": "Introduction",
+  "source": "@site/docs/chapter-9/robotics-software-architectures.md",
+  "sourceDirName": "chapter-9",
+  "slug": "/chapter-9/robotics-software-architectures",
+  "permalink": "/docs/chapter-9/robotics-software-architectures",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-9/robotics-software-architectures.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Human-Robot Interaction",
+    "permalink": "/docs/chapter-9/human-robot-interaction"
+  },
+  "next": {
+    "title": "Robotics Security and Privacy",
+    "permalink": "/docs/chapter-9/robotics-security-and-privacy"
+  }
+}

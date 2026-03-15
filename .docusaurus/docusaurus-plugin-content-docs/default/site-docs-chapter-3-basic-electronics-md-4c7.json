@@ -1,0 +1,26 @@
+{
+  "id": "chapter-3/basic-electronics",
+  "title": "Chapter 3: Electronics & Circuits - Basic Electronics",
+  "description": "Overview",
+  "source": "@site/docs/chapter-3/basic-electronics.md",
+  "sourceDirName": "chapter-3",
+  "slug": "/chapter-3/basic-electronics",
+  "permalink": "/docs/chapter-3/basic-electronics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-3/basic-electronics.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Basic Electronics"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Material Selection",
+    "permalink": "/docs/chapter-2/material-selection"
+  },
+  "next": {
+    "title": "Power Systems",
+    "permalink": "/docs/chapter-3/power-systems"
+  }
+}

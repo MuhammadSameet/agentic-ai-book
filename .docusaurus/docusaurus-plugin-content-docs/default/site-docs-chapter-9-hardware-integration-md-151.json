@@ -1,0 +1,17 @@
+{
+  "id": "chapter-9/hardware-integration",
+  "title": "Chapter 9: System Integration - Hardware Integration",
+  "description": "Overview",
+  "source": "@site/docs/chapter-9/hardware-integration.md",
+  "sourceDirName": "chapter-9",
+  "slug": "/chapter-9/hardware-integration",
+  "permalink": "/docs/chapter-9/hardware-integration",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-9/hardware-integration.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Hardware Integration"
+  }
+}

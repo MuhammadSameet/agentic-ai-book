@@ -1,0 +1,26 @@
+{
+  "id": "physical-ai/learning-algorithms",
+  "title": "Learning Algorithms in Physical AI",
+  "description": "Overview",
+  "source": "@site/docs/physical-ai/learning-algorithms.md",
+  "sourceDirName": "physical-ai",
+  "slug": "/physical-ai/learning-algorithms",
+  "permalink": "/docs/physical-ai/learning-algorithms",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/physical-ai/learning-algorithms.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Learning Algorithms"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Actuation and Control",
+    "permalink": "/docs/physical-ai/actuation-and-control"
+  },
+  "next": {
+    "title": "Humanoid Robotics Basics",
+    "permalink": "/docs/humanoid-robotics/basics"
+  }
+}

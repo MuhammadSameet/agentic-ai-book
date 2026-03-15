@@ -1,0 +1,22 @@
+{
+  "id": "intro",
+  "title": "Welcome to the Robotics Platform",
+  "description": "Welcome to the Robotics Platform, a complete Education & AI-Agent Ecosystem. This AI-Native educational platform provides comprehensive learning materials about robotics, artificial intelligence, and agent systems with AI-powered learning assistance, multilingual support, and contextual AI interaction capabilities.",
+  "source": "@site/docs/intro.md",
+  "sourceDirName": ".",
+  "slug": "/intro",
+  "permalink": "/docs/intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/intro.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Introduction"
+  },
+  "sidebar": "tutorialSidebar",
+  "next": {
+    "title": "Introduction to Physical AI",
+    "permalink": "/docs/physical-ai/introduction"
+  }
+}

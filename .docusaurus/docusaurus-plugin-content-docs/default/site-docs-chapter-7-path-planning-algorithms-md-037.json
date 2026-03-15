@@ -1,0 +1,27 @@
+{
+  "id": "chapter-7/path-planning-algorithms",
+  "title": "Path Planning Algorithms",
+  "description": "Introduction",
+  "source": "@site/docs/chapter-7/path-planning-algorithms.md",
+  "sourceDirName": "chapter-7",
+  "slug": "/chapter-7/path-planning-algorithms",
+  "permalink": "/docs/chapter-7/path-planning-algorithms",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-7/path-planning-algorithms.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Control Systems",
+    "permalink": "/docs/chapter-6/control-systems"
+  },
+  "next": {
+    "title": "Motion Planning",
+    "permalink": "/docs/chapter-7/motion-planning"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "permalink": "/blog/robotics-simulation-best-practices",
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/blog/2026-01-04-robotics-simulation-best-practices.md",
+  "source": "@site/blog/2026-01-04-robotics-simulation-best-practices.md",
+  "title": "Robotics Simulation Best Practices - From Development to Deployment",
+  "description": "Simulation plays a crucial role in robotics development, allowing engineers and researchers to test algorithms, validate designs, and train AI systems before deploying to real hardware. This article explores best practices for robotics simulation, covering everything from model creation to deployment strategies.",
+  "date": "2026-01-04T00:00:00.000Z",
+  "tags": [
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/blog/tags/robotics"
+    },
+    {
+      "inline": true,
+      "label": "simulation",
+      "permalink": "/blog/tags/simulation"
+    },
+    {
+      "inline": true,
+      "label": "development",
+      "permalink": "/blog/tags/development"
+    },
+    {
+      "inline": true,
+      "label": "best-practices",
+      "permalink": "/blog/tags/best-practices"
+    },
+    {
+      "inline": true,
+      "label": "deployment",
+      "permalink": "/blog/tags/deployment"
+    }
+  ],
+  "readingTime": 11.79,
+  "hasTruncateMarker": false,
+  "authors": [
+    {
+      "name": "Simulation Team",
+      "title": "Experts in Robotics Simulation",
+      "url": "https://github.com/panaversity/robotics-textbook",
+      "imageURL": "https://github.com/panaversity.png",
+      "key": "simulation-team",
+      "page": null
+    }
+  ],
+  "frontMatter": {
+    "slug": "robotics-simulation-best-practices",
+    "title": "Robotics Simulation Best Practices - From Development to Deployment",
+    "authors": [
+      "simulation-team"
+    ],
+    "tags": [
+      "robotics",
+      "simulation",
+      "development",
+      "best-practices",
+      "deployment"
+    ]
+  },
+  "unlisted": false,
+  "prevItem": {
+    "title": "Human-Robot Interaction Techniques - Designing Intuitive Robot Interfaces",
+    "permalink": "/blog/human-robot-interaction-techniques"
+  },
+  "nextItem": {
+    "title": "AI Agents in Robotics - Intelligence Meets Automation",
+    "permalink": "/blog/ai-agents-in-robotics"
+  }
+}

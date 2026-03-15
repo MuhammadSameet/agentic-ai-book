@@ -1,0 +1,26 @@
+{
+  "id": "humanoid-robotics/kinematics",
+  "title": "Kinematics in Humanoid Robotics",
+  "description": "Overview",
+  "source": "@site/docs/humanoid-robotics/kinematics.md",
+  "sourceDirName": "humanoid-robotics",
+  "slug": "/humanoid-robotics/kinematics",
+  "permalink": "/docs/humanoid-robotics/kinematics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/humanoid-robotics/kinematics.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Kinematics"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Humanoid Robotics Basics",
+    "permalink": "/docs/humanoid-robotics/basics"
+  },
+  "next": {
+    "title": "Locomotion",
+    "permalink": "/docs/humanoid-robotics/locomotion"
+  }
+}

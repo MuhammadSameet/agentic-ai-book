@@ -1,0 +1,27 @@
+{
+  "id": "chapter-9/robotics-security-and-privacy",
+  "title": "Robotics Security and Privacy",
+  "description": "Introduction",
+  "source": "@site/docs/chapter-9/robotics-security-and-privacy.md",
+  "sourceDirName": "chapter-9",
+  "slug": "/chapter-9/robotics-security-and-privacy",
+  "permalink": "/docs/chapter-9/robotics-security-and-privacy",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-9/robotics-security-and-privacy.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Robotics Software Architectures",
+    "permalink": "/docs/chapter-9/robotics-software-architectures"
+  },
+  "next": {
+    "title": "Service Robots",
+    "permalink": "/docs/chapter-10/service-robots"
+  }
+}

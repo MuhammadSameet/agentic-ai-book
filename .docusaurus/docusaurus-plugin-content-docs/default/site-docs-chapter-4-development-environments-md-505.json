@@ -1,0 +1,27 @@
+{
+  "id": "chapter-4/development-environments",
+  "title": "Development Environments and Tools",
+  "description": "Introduction",
+  "source": "@site/docs/chapter-4/development-environments.md",
+  "sourceDirName": "chapter-4",
+  "slug": "/chapter-4/development-environments",
+  "permalink": "/docs/chapter-4/development-environments",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-4/development-environments.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Programming Languages",
+    "permalink": "/docs/chapter-4/programming-languages"
+  },
+  "next": {
+    "title": "Simulation Frameworks and Virtual Testing",
+    "permalink": "/docs/chapter-4/simulation-frameworks"
+  }
+}

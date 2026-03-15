@@ -1,0 +1,27 @@
+{
+  "id": "chapter-4/simulation-frameworks",
+  "title": "Simulation Frameworks and Virtual Testing",
+  "description": "Introduction",
+  "source": "@site/docs/chapter-4/simulation-frameworks.md",
+  "sourceDirName": "chapter-4",
+  "slug": "/chapter-4/simulation-frameworks",
+  "permalink": "/docs/chapter-4/simulation-frameworks",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-4/simulation-frameworks.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Development Environments and Tools",
+    "permalink": "/docs/chapter-4/development-environments"
+  },
+  "next": {
+    "title": "Debugging and Troubleshooting Robotics Code",
+    "permalink": "/docs/chapter-4/debugging-and-troubleshooting"
+  }
+}

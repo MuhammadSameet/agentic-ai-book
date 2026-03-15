@@ -1,0 +1,17 @@
+{
+  "id": "applications/education",
+  "title": "Education Applications",
+  "description": "This section covers applications of Physical AI and Humanoid Robotics in educational settings.",
+  "source": "@site/docs/applications/education.md",
+  "sourceDirName": "applications",
+  "slug": "/applications/education",
+  "permalink": "/docs/applications/education",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/applications/education.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Education Applications"
+  }
+}

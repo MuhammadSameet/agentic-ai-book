@@ -1,0 +1,70 @@
+{
+  "permalink": "/blog/ai-agents-in-robotics",
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/blog/2026-01-03-ai-agents-in-robotics.md",
+  "source": "@site/blog/2026-01-03-ai-agents-in-robotics.md",
+  "title": "AI Agents in Robotics - Intelligence Meets Automation",
+  "description": "The integration of AI agents with robotics represents one of the most exciting frontiers in technology today. This convergence is creating intelligent autonomous systems that can perceive, reason, learn, and act in complex environments. In this article, we explore how AI agents are transforming robotics and what it means for the future of automation.",
+  "date": "2026-01-03T00:00:00.000Z",
+  "tags": [
+    {
+      "inline": true,
+      "label": "ai",
+      "permalink": "/blog/tags/ai"
+    },
+    {
+      "inline": true,
+      "label": "agents",
+      "permalink": "/blog/tags/agents"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/blog/tags/robotics"
+    },
+    {
+      "inline": true,
+      "label": "artificial-intelligence",
+      "permalink": "/blog/tags/artificial-intelligence"
+    },
+    {
+      "inline": true,
+      "label": "automation",
+      "permalink": "/blog/tags/automation"
+    }
+  ],
+  "readingTime": 5.98,
+  "hasTruncateMarker": false,
+  "authors": [
+    {
+      "name": "AI Team",
+      "title": "Specialists in AI and Agent Systems",
+      "url": "https://github.com/panaversity/robotics-textbook",
+      "imageURL": "https://github.com/panaversity.png",
+      "key": "ai-team",
+      "page": null
+    }
+  ],
+  "frontMatter": {
+    "slug": "ai-agents-in-robotics",
+    "title": "AI Agents in Robotics - Intelligence Meets Automation",
+    "authors": [
+      "ai-team"
+    ],
+    "tags": [
+      "ai",
+      "agents",
+      "robotics",
+      "artificial-intelligence",
+      "automation"
+    ]
+  },
+  "unlisted": false,
+  "prevItem": {
+    "title": "Robotics Simulation Best Practices - From Development to Deployment",
+    "permalink": "/blog/robotics-simulation-best-practices"
+  },
+  "nextItem": {
+    "title": "Fundamentals of Robotics Education - Core Concepts and Principles",
+    "permalink": "/blog/fundamentals-of-robotics-education"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "chapter-10/conclusion",
+  "title": "Conclusion",
+  "description": "Summary of Key Concepts",
+  "source": "@site/docs/chapter-10/conclusion.md",
+  "sourceDirName": "chapter-10",
+  "slug": "/chapter-10/conclusion",
+  "permalink": "/docs/chapter-10/conclusion",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-10/conclusion.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Conclusion"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Project Examples",
+    "permalink": "/docs/chapter-10/project-examples"
+  },
+  "next": {
+    "title": "Mathematical Foundations",
+    "permalink": "/docs/appendices/mathematical-foundations"
+  }
+}

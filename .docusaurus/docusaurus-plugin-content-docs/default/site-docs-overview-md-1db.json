@@ -1,0 +1,17 @@
+{
+  "id": "overview",
+  "title": "Overview of Physical AI & Humanoid Robotics",
+  "description": "This overview provides a high-level understanding of the key concepts covered in this textbook.",
+  "source": "@site/docs/overview.md",
+  "sourceDirName": ".",
+  "slug": "/overview",
+  "permalink": "/docs/overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/overview.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Overview"
+  }
+}

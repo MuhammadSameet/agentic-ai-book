@@ -1,0 +1,30 @@
+{
+  "id": "mcp/rag-chatbot",
+  "title": "RAG Chatbot MCP Server",
+  "description": "AI-powered RAG chatbot with vector database integration",
+  "source": "@site/docs/mcp/rag-chatbot.md",
+  "sourceDirName": "mcp",
+  "slug": "/mcp/rag-chatbot",
+  "permalink": "/docs/mcp/rag-chatbot",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/mcp/rag-chatbot.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_label": "RAG Chatbot",
+    "sidebar_position": 4,
+    "title": "RAG Chatbot MCP Server",
+    "description": "AI-powered RAG chatbot with vector database integration"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Control Systems",
+    "permalink": "/docs/mcp/control-systems"
+  },
+  "next": {
+    "title": "Vector Database",
+    "permalink": "/docs/mcp/vector-database"
+  }
+}

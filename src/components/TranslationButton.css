@@ -1,0 +1,66 @@
+.translation-container {
+  margin: 16px 0;
+}
+
+.translation-button {
+  background-color: #f8f9fa;
+  color: #007cba;
+  border: 1px solid #007cba;
+  border-radius: 4px;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.translation-button:hover {
+  background-color: #e9ecef;
+}
+
+.translation-button:disabled {
+  background-color: #e9ecef;
+  color: #6c757d;
+  cursor: not-allowed;
+}
+
+.translation-button.active {
+  background-color: #007cba;
+  color: white;
+}
+
+.translation-error {
+  color: #dc3545;
+  font-size: 14px;
+  margin-top: 8px;
+  padding: 8px;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  border-radius: 4px;
+}
+
+.translated-content {
+  margin-top: 16px;
+  padding: 16px;
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+}
+
+.translation-marker {
+  font-weight: bold;
+  color: #007cba;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.translated-content .content {
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .translation-button {
+    width: 100%;
+    padding: 12px;
+  }
+}

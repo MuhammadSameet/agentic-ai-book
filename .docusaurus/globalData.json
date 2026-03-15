@@ -1,0 +1,373 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/docs",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "appendices/mathematical-foundations",
+              "path": "/docs/appendices/mathematical-foundations",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "appendices/software-tools",
+              "path": "/docs/appendices/software-tools",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "appendices/standards",
+              "path": "/docs/appendices/standards",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "appendices/troubleshooting",
+              "path": "/docs/appendices/troubleshooting",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "applications/education",
+              "path": "/docs/applications/education"
+            },
+            {
+              "id": "applications/healthcare",
+              "path": "/docs/applications/healthcare"
+            },
+            {
+              "id": "applications/industrial",
+              "path": "/docs/applications/industrial"
+            },
+            {
+              "id": "chapter-1/applications",
+              "path": "/docs/chapter-1/applications",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-1/future-trends",
+              "path": "/docs/chapter-1/future-trends",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-1/history-of-robotics",
+              "path": "/docs/chapter-1/history-of-robotics",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-1/introduction",
+              "path": "/docs/chapter-1/introduction",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-1/summary",
+              "path": "/docs/chapter-1/summary",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-1/types-of-robots",
+              "path": "/docs/chapter-1/types-of-robots",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-10/conclusion",
+              "path": "/docs/chapter-10/conclusion",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-10/emerging-applications",
+              "path": "/docs/chapter-10/emerging-applications",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-10/industrial-applications",
+              "path": "/docs/chapter-10/industrial-applications"
+            },
+            {
+              "id": "chapter-10/project-examples",
+              "path": "/docs/chapter-10/project-examples",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-10/research-platforms",
+              "path": "/docs/chapter-10/research-platforms",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-10/service-robots",
+              "path": "/docs/chapter-10/service-robots",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-2/actuators",
+              "path": "/docs/chapter-2/actuators",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-2/material-selection",
+              "path": "/docs/chapter-2/material-selection",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-2/mechanical-components",
+              "path": "/docs/chapter-2/mechanical-components",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-2/structural-design",
+              "path": "/docs/chapter-2/structural-design",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-2/transmission-systems",
+              "path": "/docs/chapter-2/transmission-systems",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-3/basic-electronics",
+              "path": "/docs/chapter-3/basic-electronics",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-3/control-circuits",
+              "path": "/docs/chapter-3/control-circuits",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-3/microcontrollers",
+              "path": "/docs/chapter-3/microcontrollers",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-3/power-systems",
+              "path": "/docs/chapter-3/power-systems",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-3/sensors",
+              "path": "/docs/chapter-3/sensors",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-4/debugging-and-troubleshooting",
+              "path": "/docs/chapter-4/debugging-and-troubleshooting",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-4/development-environments",
+              "path": "/docs/chapter-4/development-environments",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-4/programming-languages",
+              "path": "/docs/chapter-4/programming-languages",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-4/simulation-frameworks",
+              "path": "/docs/chapter-4/simulation-frameworks",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-5/computer-vision-for-robotics",
+              "path": "/docs/chapter-5/computer-vision-for-robotics",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-5/lidar-and-range-sensing",
+              "path": "/docs/chapter-5/lidar-and-range-sensing",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-5/sensor-fusion-and-integration",
+              "path": "/docs/chapter-5/sensor-fusion-and-integration",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-5/sensor-types",
+              "path": "/docs/chapter-5/sensor-types",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-6/actuator-systems",
+              "path": "/docs/chapter-6/actuator-systems",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-6/control-systems",
+              "path": "/docs/chapter-6/control-systems",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-6/motor-control-systems",
+              "path": "/docs/chapter-6/motor-control-systems",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-6/motor-types",
+              "path": "/docs/chapter-6/motor-types",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-7/motion-planning",
+              "path": "/docs/chapter-7/motion-planning",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-7/path-planning",
+              "path": "/docs/chapter-7/path-planning"
+            },
+            {
+              "id": "chapter-7/path-planning-algorithms",
+              "path": "/docs/chapter-7/path-planning-algorithms",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-7/trajectory-optimization",
+              "path": "/docs/chapter-7/trajectory-optimization",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-8/deep-learning-applications",
+              "path": "/docs/chapter-8/deep-learning-applications",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-8/machine-learning",
+              "path": "/docs/chapter-8/machine-learning"
+            },
+            {
+              "id": "chapter-8/machine-learning-for-robotics",
+              "path": "/docs/chapter-8/machine-learning-for-robotics",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-8/neural-networks-in-robotics",
+              "path": "/docs/chapter-8/neural-networks-in-robotics",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-9/hardware-integration",
+              "path": "/docs/chapter-9/hardware-integration"
+            },
+            {
+              "id": "chapter-9/human-robot-interaction",
+              "path": "/docs/chapter-9/human-robot-interaction",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-9/robotics-security-and-privacy",
+              "path": "/docs/chapter-9/robotics-security-and-privacy",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-9/robotics-software-architectures",
+              "path": "/docs/chapter-9/robotics-software-architectures",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "future/challenges",
+              "path": "/docs/future/challenges"
+            },
+            {
+              "id": "future/ethics",
+              "path": "/docs/future/ethics"
+            },
+            {
+              "id": "future/opportunities",
+              "path": "/docs/future/opportunities"
+            },
+            {
+              "id": "humanoid-robotics/basics",
+              "path": "/docs/humanoid-robotics/basics",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "humanoid-robotics/kinematics",
+              "path": "/docs/humanoid-robotics/kinematics",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "humanoid-robotics/locomotion",
+              "path": "/docs/humanoid-robotics/locomotion",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "humanoid-robotics/manipulation",
+              "path": "/docs/humanoid-robotics/manipulation",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "intro",
+              "path": "/docs/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "mcp/control-systems",
+              "path": "/docs/mcp/control-systems",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "mcp/motion-planning",
+              "path": "/docs/mcp/motion-planning",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "mcp/physical-ai-basics",
+              "path": "/docs/mcp/physical-ai-basics",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "mcp/rag-chatbot",
+              "path": "/docs/mcp/rag-chatbot",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "mcp/vector-database",
+              "path": "/docs/mcp/vector-database",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "overview",
+              "path": "/docs/overview"
+            },
+            {
+              "id": "physical-ai/actuation-and-control",
+              "path": "/docs/physical-ai/actuation-and-control",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "physical-ai/introduction",
+              "path": "/docs/physical-ai/introduction",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "physical-ai/learning-algorithms",
+              "path": "/docs/physical-ai/learning-algorithms",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "physical-ai/sensors-and-perception",
+              "path": "/docs/physical-ai/sensors-and-perception",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/docs/intro",
+                "label": "intro"
+              }
+            },
+            "blogSidebar": {}
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

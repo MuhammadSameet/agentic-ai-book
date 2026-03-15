@@ -1,0 +1,17 @@
+{
+  "id": "future/opportunities",
+  "title": "Future Opportunities",
+  "description": "This section discusses future opportunities in Physical AI and Humanoid Robotics.",
+  "source": "@site/docs/future/opportunities.md",
+  "sourceDirName": "future",
+  "slug": "/future/opportunities",
+  "permalink": "/docs/future/opportunities",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/future/opportunities.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Future Opportunities"
+  }
+}

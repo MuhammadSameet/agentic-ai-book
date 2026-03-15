@@ -1,0 +1,26 @@
+{
+  "id": "chapter-2/transmission-systems",
+  "title": "Chapter 2: Mechanical Design - Transmission Systems",
+  "description": "Overview",
+  "source": "@site/docs/chapter-2/transmission-systems.md",
+  "sourceDirName": "chapter-2",
+  "slug": "/chapter-2/transmission-systems",
+  "permalink": "/docs/chapter-2/transmission-systems",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-2/transmission-systems.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Transmission Systems"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Actuators",
+    "permalink": "/docs/chapter-2/actuators"
+  },
+  "next": {
+    "title": "Structural Design",
+    "permalink": "/docs/chapter-2/structural-design"
+  }
+}

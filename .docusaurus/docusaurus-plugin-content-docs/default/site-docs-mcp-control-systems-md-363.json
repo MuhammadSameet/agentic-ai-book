@@ -1,0 +1,30 @@
+{
+  "id": "mcp/control-systems",
+  "title": "Control Systems MCP Server",
+  "description": "MCP server for robotics control systems and control theory",
+  "source": "@site/docs/mcp/control-systems.md",
+  "sourceDirName": "mcp",
+  "slug": "/mcp/control-systems",
+  "permalink": "/docs/mcp/control-systems",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/mcp/control-systems.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_label": "Control Systems",
+    "sidebar_position": 3,
+    "title": "Control Systems MCP Server",
+    "description": "MCP server for robotics control systems and control theory"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Motion Planning",
+    "permalink": "/docs/mcp/motion-planning"
+  },
+  "next": {
+    "title": "RAG Chatbot",
+    "permalink": "/docs/mcp/rag-chatbot"
+  }
+}

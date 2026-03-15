@@ -1,0 +1,26 @@
+{
+  "id": "physical-ai/introduction",
+  "title": "Introduction to Physical AI",
+  "description": "What is Physical AI?",
+  "source": "@site/docs/physical-ai/introduction.md",
+  "sourceDirName": "physical-ai",
+  "slug": "/physical-ai/introduction",
+  "permalink": "/docs/physical-ai/introduction",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/physical-ai/introduction.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Introduction to Physical AI"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Introduction",
+    "permalink": "/docs/intro"
+  },
+  "next": {
+    "title": "Sensors and Perception",
+    "permalink": "/docs/physical-ai/sensors-and-perception"
+  }
+}

@@ -1,0 +1,19 @@
+.text-selection-popup {
+  transition: opacity 0.2s ease-in-out;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  user-select: none;
+  pointer-events: auto;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.text-selection-popup:hover {
+  opacity: 0.9;
+}
+
+/* Ensure the popup doesn't interfere with selection */
+::selection {
+  background: #b3d7ff;
+}

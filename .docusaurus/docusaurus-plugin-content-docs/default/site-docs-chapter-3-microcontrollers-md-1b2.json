@@ -1,0 +1,27 @@
+{
+  "id": "chapter-3/microcontrollers",
+  "title": "Microcontroller Architectures and Integration",
+  "description": "Introduction",
+  "source": "@site/docs/chapter-3/microcontrollers.md",
+  "sourceDirName": "chapter-3",
+  "slug": "/chapter-3/microcontrollers",
+  "permalink": "/docs/chapter-3/microcontrollers",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-3/microcontrollers.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Sensors",
+    "permalink": "/docs/chapter-3/sensors"
+  },
+  "next": {
+    "title": "Programming Languages",
+    "permalink": "/docs/chapter-4/programming-languages"
+  }
+}

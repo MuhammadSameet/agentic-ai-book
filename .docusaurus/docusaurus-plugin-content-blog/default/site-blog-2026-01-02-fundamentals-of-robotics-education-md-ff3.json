@@ -1,0 +1,64 @@
+{
+  "permalink": "/blog/fundamentals-of-robotics-education",
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/blog/2026-01-02-fundamentals-of-robotics-education.md",
+  "source": "@site/blog/2026-01-02-fundamentals-of-robotics-education.md",
+  "title": "Fundamentals of Robotics Education - Core Concepts and Principles",
+  "description": "Robotics education forms the foundation for understanding and developing intelligent autonomous systems. This comprehensive overview covers the essential concepts that every robotics enthusiast and professional should master.",
+  "date": "2026-01-02T00:00:00.000Z",
+  "tags": [
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/blog/tags/robotics"
+    },
+    {
+      "inline": true,
+      "label": "education",
+      "permalink": "/blog/tags/education"
+    },
+    {
+      "inline": true,
+      "label": "fundamentals",
+      "permalink": "/blog/tags/fundamentals"
+    },
+    {
+      "inline": true,
+      "label": "curriculum",
+      "permalink": "/blog/tags/curriculum"
+    }
+  ],
+  "readingTime": 3.01,
+  "hasTruncateMarker": false,
+  "authors": [
+    {
+      "name": "Robotics Platform Team",
+      "title": "Creators of the AI-Native Robotics Platform",
+      "url": "https://github.com/panaversity/robotics-textbook",
+      "imageURL": "https://github.com/panaversity.png",
+      "key": "robotics-team",
+      "page": null
+    }
+  ],
+  "frontMatter": {
+    "slug": "fundamentals-of-robotics-education",
+    "title": "Fundamentals of Robotics Education - Core Concepts and Principles",
+    "authors": [
+      "robotics-team"
+    ],
+    "tags": [
+      "robotics",
+      "education",
+      "fundamentals",
+      "curriculum"
+    ]
+  },
+  "unlisted": false,
+  "prevItem": {
+    "title": "AI Agents in Robotics - Intelligence Meets Automation",
+    "permalink": "/blog/ai-agents-in-robotics"
+  },
+  "nextItem": {
+    "title": "Introducing the Robotics Platform - Complete Education & AI-Agent Ecosystem",
+    "permalink": "/blog/introducing-robotics-platform"
+  }
+}

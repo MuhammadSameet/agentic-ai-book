@@ -1,0 +1,27 @@
+{
+  "id": "chapter-7/motion-planning",
+  "title": "Motion Planning",
+  "description": "Introduction",
+  "source": "@site/docs/chapter-7/motion-planning.md",
+  "sourceDirName": "chapter-7",
+  "slug": "/chapter-7/motion-planning",
+  "permalink": "/docs/chapter-7/motion-planning",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-7/motion-planning.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Path Planning Algorithms",
+    "permalink": "/docs/chapter-7/path-planning-algorithms"
+  },
+  "next": {
+    "title": "Trajectory Optimization",
+    "permalink": "/docs/chapter-7/trajectory-optimization"
+  }
+}

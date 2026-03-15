@@ -1,0 +1,26 @@
+{
+  "id": "chapter-4/programming-languages",
+  "title": "Chapter 4: Programming & Control - Programming Languages",
+  "description": "Overview",
+  "source": "@site/docs/chapter-4/programming-languages.md",
+  "sourceDirName": "chapter-4",
+  "slug": "/chapter-4/programming-languages",
+  "permalink": "/docs/chapter-4/programming-languages",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-4/programming-languages.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Programming Languages"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Microcontroller Architectures and Integration",
+    "permalink": "/docs/chapter-3/microcontrollers"
+  },
+  "next": {
+    "title": "Development Environments and Tools",
+    "permalink": "/docs/chapter-4/development-environments"
+  }
+}

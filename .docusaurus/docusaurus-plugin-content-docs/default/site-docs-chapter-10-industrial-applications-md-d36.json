@@ -1,0 +1,17 @@
+{
+  "id": "chapter-10/industrial-applications",
+  "title": "Chapter 10: Applications & Case Studies - Industrial Applications",
+  "description": "Overview",
+  "source": "@site/docs/chapter-10/industrial-applications.md",
+  "sourceDirName": "chapter-10",
+  "slug": "/chapter-10/industrial-applications",
+  "permalink": "/docs/chapter-10/industrial-applications",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-10/industrial-applications.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Industrial Applications"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "chapter-1/introduction",
+  "title": "Chapter 1: Introduction to Robotics",
+  "description": "Overview",
+  "source": "@site/docs/chapter-1/introduction.md",
+  "sourceDirName": "chapter-1",
+  "slug": "/chapter-1/introduction",
+  "permalink": "/docs/chapter-1/introduction",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-1/introduction.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Introduction to Robotics"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Manipulation",
+    "permalink": "/docs/humanoid-robotics/manipulation"
+  },
+  "next": {
+    "title": "History of Robotics",
+    "permalink": "/docs/chapter-1/history-of-robotics"
+  }
+}

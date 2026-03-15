@@ -1,0 +1,27 @@
+{
+  "id": "chapter-7/trajectory-optimization",
+  "title": "Trajectory Optimization",
+  "description": "Introduction",
+  "source": "@site/docs/chapter-7/trajectory-optimization.md",
+  "sourceDirName": "chapter-7",
+  "slug": "/chapter-7/trajectory-optimization",
+  "permalink": "/docs/chapter-7/trajectory-optimization",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/docs/chapter-7/trajectory-optimization.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Motion Planning",
+    "permalink": "/docs/chapter-7/motion-planning"
+  },
+  "next": {
+    "title": "Machine Learning for Robotics",
+    "permalink": "/docs/chapter-8/machine-learning-for-robotics"
+  }
+}
