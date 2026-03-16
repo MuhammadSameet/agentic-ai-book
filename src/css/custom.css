@@ -103,10 +103,11 @@
 /* Footer */
 .footer {
   background: var(--ifm-footer-background-color) !important;
-  color: var(--ifm-text-color-inverse);
+  color: var(--ifm-text-color);
   padding: 4rem 0 2rem 0;
   margin-top: 4rem;
   border-top: 1px solid var(--ifm-border-color);
+  font-family: var(--ifm-font-family-base);
 }
 
 .footer__title {
@@ -116,14 +117,16 @@
   margin-bottom: 1.5rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
+  font-family: var(--ifm-font-family-base);
 }
 
 .footer__link-item {
-  color: var(--ifm-text-color-inverse);
+  color: var(--ifm-text-color);
   transition: all 0.2s ease;
   display: flex;
   align-items: center;
   padding: 0.25rem 0;
+  font-family: var(--ifm-font-family-base);
 }
 
 .footer__link-item:hover {
@@ -163,7 +166,7 @@
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(99, 102, 241, 0.1);
   color: var(--ifm-text-color-secondary);
   transition: all 0.3s ease;
 }

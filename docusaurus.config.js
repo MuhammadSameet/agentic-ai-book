@@ -81,7 +81,7 @@ const config = {
             items: [
               { label: 'Stack Overflow', href: 'https://stackoverflow.com/questions/tagged/physical-ai' },
               { label: 'Discord', href: 'https://discord.gg/panaversity' },
-              { label: 'X (Twitter)', href: 'https://twitter.com/panaversity' },
+              { label: 'X (Twitter)', href: 'https://x.com/Sameet_Shhaid' },
             ],
           },
           {
@@ -94,8 +94,8 @@ const config = {
           {
             title: 'Contact',
             items: [
-              { label: 'Email', href: 'mailto:info@panaversity.com' },
-              { label: 'LinkedIn', href: 'https://linkedin.com/company/panaversity' },
+              { label: 'Email', href: 'mailto:muhammadsameett@gmail.com' },
+              { label: 'LinkedIn', href: 'https://www.linkedin.com/in/muhammad-sameet-shahid/' },
             ],
           },
         ],

@@ -7,10 +7,10 @@ export default {
   "title": "Physical AI - Interactive Textbook",
   "tagline": "Master Physical AI and Humanoid Robotics",
   "favicon": "img/favicon.ico",
-  "url": "https://hackahton-book.vercel.app",
+  "url": "https://agentic-ai-book.vercel.app",
   "baseUrl": "/",
-  "organizationName": "panaversity",
-  "projectName": "robotics-textbook",
+  "organizationName": "MuhammadSameet",
+  "projectName": "agentic-ai-book",
   "trailingSlash": false,
   "onBrokenLinks": "warn",
   "i18n": {
@@ -27,11 +27,11 @@ export default {
       {
         "docs": {
           "sidebarPath": "D:\\hacakaton-01 agentic book\\frontend\\sidebars.js",
-          "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/"
+          "editUrl": "https://github.com/MuhammadSameet/agentic-ai-book/tree/main/"
         },
         "blog": {
           "showReadingTime": true,
-          "editUrl": "https://github.com/panaversity/robotics-textbook/tree/main/"
+          "editUrl": "https://github.com/MuhammadSameet/agentic-ai-book/tree/main/"
         },
         "theme": {
           "customCss": "D:\\hacakaton-01 agentic book\\frontend\\src\\css\\custom.css"
@@ -60,7 +60,7 @@ export default {
           "position": "left"
         },
         {
-          "href": "https://github.com/panaversity/robotics-textbook",
+          "href": "https://github.com/MuhammadSameet/agentic-ai-book",
           "label": "GitHub",
           "position": "right"
         }
@@ -100,7 +100,7 @@ export default {
             },
             {
               "label": "X (Twitter)",
-              "href": "https://twitter.com/panaversity"
+              "href": "https://x.com/Sameet_Shhaid"
             }
           ]
         },
@@ -109,7 +109,7 @@ export default {
           "items": [
             {
               "label": "GitHub",
-              "href": "https://github.com/panaversity/robotics-textbook"
+              "href": "https://github.com/MuhammadSameet/agentic-ai-book"
             },
             {
               "label": "Blog",
@@ -122,11 +122,11 @@ export default {
           "items": [
             {
               "label": "Email",
-              "href": "mailto:info@panaversity.com"
+              "href": "mailto:muhammadsameett@gmail.com"
             },
             {
               "label": "LinkedIn",
-              "href": "https://linkedin.com/company/panaversity"
+              "href": "https://www.linkedin.com/in/muhammad-sameet-shahid/"
             }
           ]
         }
