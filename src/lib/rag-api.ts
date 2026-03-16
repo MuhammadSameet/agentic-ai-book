@@ -9,7 +9,7 @@ declare const process: {
 };
 
 // Use environment variable or default to Railway backend URL
-const BACKEND_URL = (typeof process !== 'undefined' && process.env?.BACKEND_URL) || 'https://test-backend-production-050c.up.railway.app';
+const BACKEND_URL = (typeof process !== 'undefined' && process.env?.BACKEND_URL) || 'https://abc-backend-production-1ac3.up.railway.app';
 
 export async function queryRAG(query: string, topK: number = 5) {
   try {

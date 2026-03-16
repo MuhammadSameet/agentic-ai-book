@@ -8,7 +8,7 @@
   "rewrites": [
     {
       "source": "/api/(.*)",
-      "destination": "https://test-backend-production-050c.up.railway.app"
+      "destination": "https://abc-backend-production-1ac3.up.railway.app"
     }
   ]
 }

@@ -5,11 +5,11 @@ const config = {
   tagline: 'Master Physical AI and Humanoid Robotics',
   favicon: 'img/favicon.ico',
 
-  url: 'https://hackahton-book.vercel.app',
+  url: 'https://agentic-ai-book.vercel.app',
   baseUrl: '/',
 
-  organizationName: 'panaversity',
-  projectName: 'robotics-textbook',
+  organizationName: 'MuhammadSameet',
+  projectName: 'agentic-ai-book',
   trailingSlash: false,
 
   onBrokenLinks: 'warn',
@@ -27,11 +27,11 @@ const config = {
       ({
         docs: {
           sidebarPath: require.resolve('./sidebars.js'),
-          editUrl: 'https://github.com/panaversity/robotics-textbook/tree/main/',
+          editUrl: 'https://github.com/MuhammadSameet/agentic-ai-book/tree/main/',
         },
         blog: {
           showReadingTime: true,
-          editUrl: 'https://github.com/panaversity/robotics-textbook/tree/main/',
+          editUrl: 'https://github.com/MuhammadSameet/agentic-ai-book/tree/main/',
         },
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
@@ -59,7 +59,7 @@ const config = {
           },
           { to: '/blog', label: 'Blog', position: 'left' },
           {
-            href: 'https://github.com/panaversity/robotics-textbook',
+            href: 'https://github.com/MuhammadSameet/agentic-ai-book',
             label: 'GitHub',
             position: 'right',
           },
@@ -87,7 +87,7 @@ const config = {
           {
             title: 'More',
             items: [
-              { label: 'GitHub', href: 'https://github.com/panaversity/robotics-textbook' },
+              { label: 'GitHub', href: 'https://github.com/MuhammadSameet/agentic-ai-book' },
               { label: 'Blog', to: '/blog' },
             ],
           },
